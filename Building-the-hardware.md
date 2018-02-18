@@ -1,3 +1,5 @@
+See the schematic diagram in the project file.
+
 For each channel you will need one MAX31855 IC (integrated circuit) matched to your sensor type. Most likely you will use K-type sensor so use MAX31855K ICs.  
 
 The circuit is quite simple - see the datasheet https://datasheets.maximintegrated.com/en/ds/MAX31855.pdf. Follow the application circuit and in addition consider putting a 10nF capacitor across the sensor input (it can be recommended according to other Maxim notes).  
